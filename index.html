@@ -274,15 +274,13 @@
           <img class="footer-logo" src="assets/brand-logo.png" alt="Torrino DAO logo" width="160" height="160" loading="lazy" decoding="async" />
           <img class="footer-wordmark-img" src="assets/torrino-wordmark.svg" alt="Torrino DAO" width="680" height="160" loading="lazy" decoding="async" />
         </a>
-        <p class="footer-copy">© 2023 Torrino DAO — Developed by <a href="https://happydev.fi" target="_blank" rel="noopener">Happy</a></p>
-        <div class="footer-links">
-          <span class="footer-label">Social</span>
-          <a class="footer-icon footer-icon--x" href="https://x.com/Torrino_DAO" target="_blank" rel="noopener" aria-label="Torrino DAO on X">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2H21l-6.52 7.45L22 22h-6.93l-4.56-5.96L4.3 22H1.54l6.98-7.97L2 2h7l4.11 5.5L18.244 2Zm-2.42 18h2.08L8.26 4H6.18l9.644 16Z"/></svg>
-          </a>
-          <a class="footer-icon footer-icon--discord" href="https://discord.com/invite/yYkwEjcKa9" target="_blank" rel="noopener" aria-label="Torrino DAO on Discord">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A16.4 16.4 0 0 0 16.2 3l-.2.4c1.5.4 2.2 1 2.2 1a13.3 13.3 0 0 0-12.4 0s.7-.6 2.3-1L7.8 3a16.4 16.4 0 0 0-4.1 1.4C1.1 8.2.4 12 .8 15.8a16.5 16.5 0 0 0 5 2.5l.9-1.5a10.2 10.2 0 0 1-1.5-.7l.4-.3a11.7 11.7 0 0 0 12.8 0l.4.3c-.5.3-1 .5-1.5.7l.9 1.5a16.5 16.5 0 0 0 5-2.5c.5-4.4-.7-8.2-2.9-11.4ZM8.4 13.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm7.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg>
-          </a>
+        <p class="footer-copy">© 2023–<span id="copyrightYear">2026</span> Torrino DAO — Developed by <a href="https://happydev.fi" target="_blank" rel="noopener noreferrer">Happy</a></p>
+        <div class="footer-links" role="group" aria-label="Social channels and community resources">
+          <span class="footer-label">Stay connected</span>
+          <a class="footer-social-link" href="https://x.com/Torrino_DAO" target="_blank" rel="noopener noreferrer"><img src="assets/social-x.svg" alt="" width="19" height="19" />X / Twitter</a>
+          <a class="footer-social-link" href="https://discord.com/invite/yYkwEjcKa9" target="_blank" rel="noopener noreferrer"><img src="assets/social-discord.svg" alt="" width="21" height="21" />Discord</a>
+          <a class="footer-social-link" href="https://t.me/torrinodaovault" target="_blank" rel="noopener noreferrer"><img src="assets/social-telegram.svg" alt="" width="21" height="21" />Telegram</a>
+          <a class="footer-social-link" href="https://happydao.github.io/torrino-dao-hub/" target="_blank" rel="noopener noreferrer"><img src="assets/social-hub.svg" alt="" width="24" height="24" />Hub</a>
         </div>
       </div>
     </footer>
@@ -1865,6 +1863,9 @@
         setTimeout(() => copyBtn.textContent = 'Copy', 1200);
       } catch (_) {}
     });
+
+    const copyrightYear = document.getElementById('copyrightYear');
+    if (copyrightYear) copyrightYear.textContent = String(new Date().getFullYear());
 
     loadDashboard();
     loadHistoryCharts();
