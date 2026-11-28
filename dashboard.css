@@ -32,9 +32,9 @@ button{cursor:pointer}
 .intro-block{background:#fff}
 .treasury-strip{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;max-width:var(--maxw);margin:auto;padding:0 var(--gutter) 48px}
 .treasury-photo-wrap{grid-column:1/-1;min-width:0}
-.treasury-photo-card{position:relative;min-height:330px;background:var(--navy) url('assets/hero.png') right 44%/auto 145% no-repeat;overflow:hidden}
-.treasury-photo-card::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#071b27 0%,#071b27ed 35%,#071b2780 62%,#071b2710 100%)}
-.treasury-photo-overlay{position:relative;z-index:1;padding:44px;max-width:75%;display:flex;flex-direction:column;align-items:flex-start;gap:14px;color:white}
+.treasury-photo-card{position:relative;min-height:330px;background:var(--navy) url('assets/hero.png') center 42%/cover no-repeat;overflow:hidden}
+.treasury-photo-card::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,27,39,.98) 0%,rgba(7,27,39,.88) 28%,rgba(7,27,39,.54) 52%,rgba(7,27,39,.12) 78%,transparent 100%)}
+.treasury-photo-overlay{position:relative;z-index:2;padding:44px;max-width:75%;display:flex;flex-direction:column;align-items:flex-start;gap:14px;color:white}
 .hero-heading{margin:0;font:400 clamp(32px,4vw,52px)/1.12 var(--font-display);letter-spacing:-.04em}
 .hero-label,.section-kicker,.metric-label{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:var(--green)}
 .treasury-photo-overlay .hero-label{color:#b8ced0;margin-top:12px}

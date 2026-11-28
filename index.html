@@ -324,10 +324,10 @@
     };
 
     const colors = {
-      tokens: '#245c50',
-      stables: '#7c9d83',
-      staking: '#b5a77e',
-      nfts: '#8f9fac',
+      tokens: '#2D78A5',
+      stables: '#2E9B79',
+      staking: '#D69A3D',
+      nfts: '#8A62B5',
     };
 
     const fmtUsd = (v, digits = 2) => {
@@ -558,11 +558,11 @@
         nfts: 'NFT<br>Mix',
       };
       const palette = {
-        tokens: ['#245c50', '#7c9d83', '#b5a77e', '#8f9fac', '#102b35', '#cae8d8'],
-        stables: ['#7c9d83', '#245c50', '#b5a77e', '#8f9fac', '#102b35', '#cae8d8'],
-        staking: ['#b5a77e', '#7c9d83', '#245c50', '#8f9fac'],
-        nfts: ['#8f9fac', '#245c50', '#7c9d83', '#b5a77e', '#102b35', '#cae8d8'],
-      }[tab] || ['#245c50'];
+        tokens: ['#2D78A5', '#D69A3D', '#8A62B5', '#2E9B79', '#D3655C', '#5D72C4', '#C0799C', '#829441'],
+        stables: ['#2E9B79', '#5D72C4', '#D69A3D', '#8A62B5', '#D3655C', '#2D78A5', '#C0799C', '#829441'],
+        staking: ['#D69A3D', '#2D78A5', '#8A62B5', '#2E9B79', '#D3655C', '#5D72C4', '#C0799C', '#829441'],
+        nfts: ['#8A62B5', '#2D78A5', '#D69A3D', '#2E9B79', '#D3655C', '#5D72C4', '#C0799C', '#829441'],
+      }[tab] || ['#2D78A5'];
       const total = rows.reduce((sum, row) => sum + row.value, 0);
       const topRows = rows.slice(0, 8);
       const topValue = topRows.reduce((sum, row) => sum + row.value, 0);
