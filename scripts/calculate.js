@@ -84,8 +84,8 @@ async function main() {
         const data = {
             lastUpdated: new Date().toLocaleDateString("it-IT", { timeZone: "Europe/Rome", day: '2-digit', month: '2-digit', year: '2-digit' }),
             treasuryValue: Math.round(treasuryValue),
-            treasuryGen1: Math.round(treasuryValue * 0.90),
-            treasuryGen2: Math.round(treasuryValue * 0.10),
+            treasuryGen1: Number((treasuryValue * 0.90).toFixed(2)),
+            treasuryGen2: Number((treasuryValue * 0.10).toFixed(2)),
             solPrice: Math.round(solPrice),
             nftGen1Value: Math.round(gen1ValReale * solPrice),
             nftGen1ValueSol: gen1ValReale.toFixed(2),

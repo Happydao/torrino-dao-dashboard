@@ -336,14 +336,11 @@
       const opts = Math.abs(num) >= 1000 ? { maximumFractionDigits: digits } : { maximumFractionDigits: digits, minimumFractionDigits: 0 };
       return '$' + num.toLocaleString('en-US', opts);
     };
-    const fmtUsdBig = (v) => fmtUsd(v, Number(v) % 1 === 0 ? 0 : 2) + ' USD';
-    const fmtUsdCompact = (v) => {
+    const fmtUsdFull = (v) => {
       const num = Number(v);
-      if (!Number.isFinite(num)) return '-';
-      if (Math.abs(num) >= 1000000) return '$' + (num / 1000000).toFixed(2).replace(/\.00$/, '') + 'M';
-      if (Math.abs(num) >= 1000) return '$' + (num / 1000).toFixed(1).replace(/\.0$/, '') + 'K';
-      return fmtUsd(num, 0);
+      return Number.isFinite(num) ? '$' + num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '-';
     };
+    const fmtUsdBig = (v) => fmtUsd(v, Number(v) % 1 === 0 ? 0 : 2) + ' USD';
     const fmtNum = (v, digits = 4) => {
       const num = Number(v);
       if (!Number.isFinite(num)) return '-';
@@ -390,12 +387,12 @@
     }
 
     function renderOverview(data) {
-      setText('treasuryValue', fmtUsdCompact(data.treasuryValueExact ?? data.treasuryValue));
-      setText('stableValue', fmtUsdCompact(data.stableValueExact ?? data.stableValue));
+      setText('treasuryValue', fmtUsdFull(data.treasuryValueExact ?? data.treasuryValue));
+      setText('stableValue', fmtUsdFull(data.stableValueExact ?? data.stableValue));
       setText('stableValueCard', fmtUsdBig(data.stableValueExact ?? data.stableValue));
       setText('stablePercentage', data.stablePercentage ?? '-');
-      setText('treasuryGen1', fmtUsdCompact(data.treasuryGen1));
-      setText('treasuryGen2', fmtUsdCompact(data.treasuryGen2));
+      setText('treasuryGen1', fmtUsdFull(data.treasuryGen1));
+      setText('treasuryGen2', fmtUsdFull(data.treasuryGen2));
       setText('footSol', fmtUsd(data.solPrice, 2));
       setText('footUpdated', data.lastUpdated ?? '-');
 
