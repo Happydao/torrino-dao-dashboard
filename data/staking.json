@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "07/12/26",
-  "updatedAt": "2026-12-07T14:18:33.290Z",
+  "lastUpdated": "08/12/26",
+  "updatedAt": "2026-12-08T14:57:40.748Z",
   "wallet": "EKjb5grMX19c3cAZa5LQjqksDpqqVLTGZrswh79WkPdD",
-  "solPrice": 61.042942878732454,
+  "solPrice": 59.1804422371482,
   "totalAmountSol": 217.623136683,
-  "totalValue": 13284.356701630955,
+  "totalValue": 12879.03346993529,
   "positions": [
     {
       "amountSol": 214.919191659,
-      "value": 13119.29993998369,
+      "value": 12719.012807630033,
       "stakeAccount": "CMuuxmyCYW32JS2ic4EqkVDGgCTrofGpmPDEPHqrj6xn",
       "validator": "SmithX2hngQMZXVN36C6TsyjthTU3YnsALAs1MaDghV"
     },
     {
       "amountSol": 2.703945024,
-      "value": 165.05676164726484,
+      "value": 160.02066230525628,
       "stakeAccount": "HFZ5KTARCit1PhfuwvvihCjWLqeHEwWTocEjM3S4WzJk",
       "validator": "gangtRyGPTvYWb8K3xS2feJQaCks4iJ7rytFUPtVqSY"
     }
