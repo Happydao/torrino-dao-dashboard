@@ -1,5 +1,5 @@
 === Update Treasury Data ===
-Started at: 2026-12-19T09:40:51Z
+Started at: 2026-12-20T09:46:31Z
 
 ----- totalvalue.js -----
 ▶️ Running token.js...
@@ -21,29 +21,32 @@ Started at: 2026-12-19T09:40:51Z
 
 🔁 Fallback to DeFiLlama for 19 tokens without price…
 
-   ↳ DeFiLlama: [REDACTED] → 0.0034516521599999997 USD
-   ↳ DeFiLlama: [REDACTED] → 0.000004714295339016568 USD
-   ↳ DeFiLlama: [REDACTED] → 0.0069882739 USD
-   ↳ DeFiLlama: [REDACTED] → 60.223068570182086 USD
+   ↳ DeFiLlama: [REDACTED] → 0.00336 USD
+
+   ↳ DeFiLlama: [REDACTED] → 0.000004707816251640138 USD
+   ↳ DeFiLlama: [REDACTED] → 0.0065825 USD
+   ↳ DeFiLlama: [REDACTED] → 59.74324428289827 USD
+
 
 ⚠️ No price available for jupfinally.com 🎁 Airdrop (JUPDROP) [[REDACTED]]
-
 ✅ Bella Bumper Play 2 Earn (PISTA) [[REDACTED]]
 
    Amount: 57,504,349
-   Price: 0.000065 USD
-   Total: 3713.11 USD
+
+   Price: 0.000064 USD
+   Total: 3654.77 USD
 
 ✅ Quantum Rango (QUANGO) [[REDACTED]]
-
    Amount: 33,950,000
-   Price: 0.000011 USD
-   Total: 369.04 USD
+   Price: 0.000013 USD
+   Total: 434.42 USD
 
 ✅ Punchy Puff (PUNCHY) [[REDACTED]]
+
    Amount: 32,354,733.555938
    Price: 0.000008 USD
    Total: 250.92 USD
+
 
 ⚠️ No price available for Moon Dump (DUMP) [[REDACTED]]
 ⚠️ No price available for ITALIA (ITA) [[REDACTED]]
@@ -52,292 +55,274 @@ Started at: 2026-12-19T09:40:51Z
    Price: 0.000000 USD
    Total: 0.07 USD
 
+
 ⚠️ No price available for Bonklet (BNKLT) [[REDACTED]]
 ⚠️ No price available for SpecterX (X) [[REDACTED]]
 ✅ Nummus Aeternitas (NUMMUS) [[REDACTED]]
+
    Amount: 541,688.305552
-   Price: 0.006125 USD
-   Total: 3317.58 USD
+   Price: 0.006154 USD
+   Total: 3333.51 USD
+
 
 ⚠️ No price available for Fock it. (Fock it.) [[REDACTED]]
 ⚠️ No price available for Moon Pump (MOONPUMP) [[REDACTED]]
 ⚠️ No price available for AIFANS (AADK) [[REDACTED]]
+
 ✅ STEAK (STEAK) [[REDACTED]]
    Amount: 103,639.665
    Price: 0.000000 USD
-
    Total: 0.02 USD
 
 ⚠️ No price available for DUMPER (DUMPER) [[REDACTED]]
 ✅ SynesisOne (SNS) [[REDACTED]]
+
    Amount: 77,779.580537
    Price: 0.000009 USD
    Total: 0.67 USD
 
 ✅ Threshold Network Tok (Wormhole) (T) [[REDACTED]]
+
    Amount: 29,151.444673
-   Price: 0.003452 USD
-   Total: 100.62 USD
+   Price: 0.003360 USD
+
+   Total: 97.95 USD
 
 ✅ Jupiter (JUP) [[REDACTED]]
 
    Amount: 27,013.923334
-   Price: 0.205883 USD
-   Total: 5561.70 USD
+   Price: 0.198974 USD
+   Total: 5375.07 USD
+
 
 ✅ Kamino (KMNO) [[REDACTED]]
    Amount: 17,623.716087
-   Price: 0.017280 USD
 
-   Total: 304.53 USD
+   Price: 0.017735 USD
+   Total: 312.56 USD
 
 ✅ DFX (DFX) [[REDACTED]]
+
    Amount: 15,000
-   Price: 0.011385 USD
-   Total: 170.77 USD
+   Price: 0.011350 USD
+   Total: 170.25 USD
 
-
-💵 Stablecoin USDY: 16897.29 USD
+💵 Stablecoin USDY: 16944.12 USD
 ✅ Ondo US Dollar Yield (USDY) [[REDACTED]]
 
    Amount: 14,653.246163
-   Price: 1.153143 USD
-   Total: 16897.29 USD
+   Price: 1.156339 USD
+   Total: 16944.12 USD
 
 ✅ Yes Token (YES) [[REDACTED]]
 
    Amount: 11,607.538102
    Price: 0.000006 USD
-
    Total: 0.07 USD
 
 ⚠️ No price available for GadZilla (GADZILLA) [[REDACTED]]
 ✅ Only1 (LIKE) (LIKE) [[REDACTED]]
+
    Amount: 7,456.12885
-   Price: 0.000460 USD
-   Total: 3.43 USD
+
+   Price: 0.000464 USD
+   Total: 3.46 USD
 
 ✅ Backpack (BP) [[REDACTED]]
 
    Amount: 3,852.900443
-   Price: 0.617989 USD
-   Total: 2381.05 USD
+   Price: 0.625086 USD
+
+   Total: 2408.40 USD
 
 ✅ Pudgy Penguins (PENGU) [[REDACTED]]
 
    Amount: 3,490.000266
-   Price: 0.003443 USD
-   Total: 12.01 USD
+   Price: 0.003365 USD
+   Total: 11.74 USD
+
 
 ✅ Lorm The Worm (L) [[REDACTED]]
-
    Amount: 3,188.7
+
    Price: 0.000005 USD
    Total: 0.02 USD
 
-💵 Stablecoin USDT: 2497.92 USD
-
+💵 Stablecoin USDT: 2497.88 USD
 ✅ Tether USD (USDT) [[REDACTED]]
 
    Amount: 2,500.0003
-   Price: 0.999169 USD
-   Total: 2497.92 USD
+
+   Price: 0.999153 USD
+   Total: 2497.88 USD
 
 ✅ NEAR (NEAR) [[REDACTED]]
 
    Amount: 1,566.204614
+   Price: 2.388962 USD
 
-   Price: 2.427196 USD
-   Total: 3801.49 USD
+   Total: 3741.60 USD
 
-💵 Stablecoin USDC: 1267.99 USD
+💵 Stablecoin USDC: 1268.02 USD
 ✅ USD Coin (USDC) [[REDACTED]]
+
    Amount: 1,268.317667
-   Price: 0.999741 USD
-   Total: 1267.99 USD
+   Price: 0.999765 USD
+   Total: 1268.02 USD
 
 ✅ Jito Staked SOL (JitoSOL) [[REDACTED]]
 
    Amount: 783.074824
-   Price: 79.300830 USD
-   Total: 62098.48 USD
+   Price: 78.675837 USD
+   Total: 61609.07 USD
 
 ⚠️ No price available for orcawall.com (+700 ORСА) (ORCA) [[REDACTED]]
 ⚠️ No price available for Porn (PORN) [[REDACTED]]
+
 ⚠️ No price available for Buttercat (BUTT) [[REDACTED]]
 ✅ Zcash (ZEC) [[REDACTED]]
 
    Amount: 120.011635
-   Price: 679.060621 USD
-   Total: 81495.18 USD
+   Price: 670.164206 USD
+   Total: 80427.50 USD
+
 
 ✅ Intel xStock (INTCx) [[REDACTED]]
 
    Amount: 62
-   Price: 58.831142 USD
-   Total: 3647.53 USD
+   Price: 58.148349 USD
+   Total: 3605.20 USD
 
 ✅ HYPE (HYPE) [[REDACTED]]
 
    Amount: 47.133673
 
-   Price: 66.289939 USD
-
-   Total: 3124.49 USD
+   Price: 66.117420 USD
+   Total: 3116.36 USD
 
 ⚠️ No price available for jupfinally.com 🎁 Airdrop (JUPDROP) [[REDACTED]]
 ✅ SolCex  (SOLCEX) [[REDACTED]]
-
    Amount: 24.4434
-   Price: 0.000886 USD
-
+   Price: 0.000860 USD
    Total: 0.02 USD
 
 ✅ Lamas Finance (LMF) [[REDACTED]]
-
    Amount: 13
-   Price: 0.001217 USD
+   Price: 0.001208 USD
    Total: 0.02 USD
 
 ✅ Solmedia (MEDIA) [[REDACTED]]
-
    Amount: 10
-
    Price: 0.000052 USD
    Total: 0.00 USD
 
 ⚠️ No price available for Jupiter (JUP) [[REDACTED]]
 ✅ Roog (ROOG) [[REDACTED]]
-
    Amount: 5
-
    Price: 0.000485 USD
    Total: 0.00 USD
 
 ✅ RUSH (RUSH) [[REDACTED]]
-
    Amount: 1
    Price: 0.000008 USD
    Total: 0.00 USD
 
 ✅ Pyth Network (PYTH) [[REDACTED]]
    Amount: 0.893082
-   Price: 0.043964 USD
+   Price: 0.044642 USD
    Total: 0.04 USD
-
 
 ✅ PAX Gold (PAXG) [[REDACTED]]
    Amount: 0.807005
-
-   Price: 3636.554603 USD
-   Total: 2934.72 USD
+   Price: 3630.459452 USD
+   Total: 2929.80 USD
 
 ✅ Parcl (PRCL) [[REDACTED]]
-
    Amount: 0.758439
-   Price: 0.004189 USD
+   Price: 0.004115 USD
    Total: 0.00 USD
-
 
 ✅ cat in a dogs world (MEW) [[REDACTED]]
-
    Amount: 0.69285
-   Price: 0.000272 USD
+   Price: 0.000268 USD
    Total: 0.00 USD
 
-
 ✅ IO (IO) [[REDACTED]]
-
    Amount: 0.468574
-   Price: 0.076065 USD
-   Total: 0.04 USD
-
+   Price: 0.073223 USD
+   Total: 0.03 USD
 
 ✅ Coinbase Wrapped BTC (cbBTC) [[REDACTED]]
-
    Amount: 0.25
-
-   Price: 47028.581314 USD
-   Total: 11757.15 USD
+   Price: 46501.962733 USD
+   Total: 11625.49 USD
 
 ✅ Wen (WEN) [[REDACTED]]
-
    Amount: 0.08034
-
    Price: 0.000005 USD
    Total: 0.00 USD
 
 ✅ Wormhole Token (W) [[REDACTED]]
-
    Amount: 0.00317
-   Price: 0.006988 USD
+   Price: 0.006582 USD
    Total: 0.00 USD
 
-
 ✅ SOL (native)
-
    Amount: 36.391269
-   Price: 60.223069 USD
-   Total: 2191.59 USD
-
+   Price: 59.743244 USD
+   Total: 2174.13 USD
 
 
 📋 TOKEN VALUE SUMMARY:
-
-[REDACTED] - Bella Bumper Play 2 Earn (PISTA) - 3713.11 USD
-
-[REDACTED] - Quantum Rango (QUANGO) - 369.04 USD
+[REDACTED] - Bella Bumper Play 2 Earn (PISTA) - 3654.77 USD
+[REDACTED] - Quantum Rango (QUANGO) - 434.42 USD
 [REDACTED] - Punchy Puff (PUNCHY) - 250.92 USD
 [REDACTED] - WIMDY 2.0 (WIMDY 2.0) - 0.07 USD
-[REDACTED] - Nummus Aeternitas (NUMMUS) - 3317.58 USD
+[REDACTED] - Nummus Aeternitas (NUMMUS) - 3333.51 USD
 [REDACTED] - STEAK (STEAK) - 0.02 USD
-
 [REDACTED] - SynesisOne (SNS) - 0.67 USD
-[REDACTED] - Threshold Network Tok (Wormhole) (T) - 100.62 USD
-[REDACTED] - Jupiter (JUP) - 5561.70 USD
-[REDACTED] - Kamino (KMNO) - 304.53 USD
-
-[REDACTED] - DFX (DFX) - 170.77 USD
-[REDACTED] - Ondo US Dollar Yield (USDY) - 16897.29 USD
+[REDACTED] - Threshold Network Tok (Wormhole) (T) - 97.95 USD
+[REDACTED] - Jupiter (JUP) - 5375.07 USD
+[REDACTED] - Kamino (KMNO) - 312.56 USD
+[REDACTED] - DFX (DFX) - 170.25 USD
+[REDACTED] - Ondo US Dollar Yield (USDY) - 16944.12 USD
 [REDACTED] - Yes Token (YES) - 0.07 USD
-[REDACTED] - Only1 (LIKE) (LIKE) - 3.43 USD
-[REDACTED] - Backpack (BP) - 2381.05 USD
-[REDACTED] - Pudgy Penguins (PENGU) - 12.01 USD
-
+[REDACTED] - Only1 (LIKE) (LIKE) - 3.46 USD
+[REDACTED] - Backpack (BP) - 2408.40 USD
+[REDACTED] - Pudgy Penguins (PENGU) - 11.74 USD
 [REDACTED] - Lorm The Worm (L) - 0.02 USD
-[REDACTED] - Tether USD (USDT) - 2497.92 USD
-[REDACTED] - NEAR (NEAR) - 3801.49 USD
-[REDACTED] - USD Coin (USDC) - 1267.99 USD
-[REDACTED] - Jito Staked SOL (JitoSOL) - 62098.48 USD
-
-[REDACTED] - Zcash (ZEC) - 81495.18 USD
-[REDACTED] - Intel xStock (INTCx) - 3647.53 USD
-[REDACTED] - HYPE (HYPE) - 3124.49 USD
+[REDACTED] - Tether USD (USDT) - 2497.88 USD
+[REDACTED] - NEAR (NEAR) - 3741.60 USD
+[REDACTED] - USD Coin (USDC) - 1268.02 USD
+[REDACTED] - Jito Staked SOL (JitoSOL) - 61609.07 USD
+[REDACTED] - Zcash (ZEC) - 80427.50 USD
+[REDACTED] - Intel xStock (INTCx) - 3605.20 USD
+[REDACTED] - HYPE (HYPE) - 3116.36 USD
 [REDACTED] - SolCex  (SOLCEX) - 0.02 USD
 [REDACTED] - Lamas Finance (LMF) - 0.02 USD
 [REDACTED] - Solmedia (MEDIA) - 0.00 USD
 [REDACTED] - Roog (ROOG) - 0.00 USD
 [REDACTED] - RUSH (RUSH) - 0.00 USD
 [REDACTED] - Pyth Network (PYTH) - 0.04 USD
-[REDACTED] - PAX Gold (PAXG) - 2934.72 USD
+[REDACTED] - PAX Gold (PAXG) - 2929.80 USD
 [REDACTED] - Parcl (PRCL) - 0.00 USD
 [REDACTED] - cat in a dogs world (MEW) - 0.00 USD
-[REDACTED] - IO (IO) - 0.04 USD
-[REDACTED] - Coinbase Wrapped BTC (cbBTC) - 11757.15 USD
+[REDACTED] - IO (IO) - 0.03 USD
+[REDACTED] - Coinbase Wrapped BTC (cbBTC) - 11625.49 USD
 [REDACTED] - Wen (WEN) - 0.00 USD
 [REDACTED] - Wormhole Token (W) - 0.00 USD
-SOL - Solana (SOL) - 2191.59 USD
+SOL - Solana (SOL) - 2174.13 USD
 
-💰 TOTAL TREASURY VALUE: 207899.55 USD
-💵 TOTAL STABLECOIN VALUE: 20663.20 USD
+💰 TOTAL TREASURY VALUE: 205993.20 USD
+💵 TOTAL STABLECOIN VALUE: 20710.03 USD
 
 ✅ Detailed token data saved to data/tokens.json
 
 
-{"totaltokenvalue":207899.54827039162,"totalstablevalue":20663.201856889595}
+{"totaltokenvalue":205993.19838718852,"totalstablevalue":20710.025586139083}
 
-✅ Total value token.js: $207899.55 USD
-💵 Stablecoin value: $20663.20 USD
+✅ Total value token.js: $205993.20 USD
+💵 Stablecoin value: $20710.03 USD
 ▶️ Running staking.js...
 🔄 Fetching stake accounts from Helius...
 
@@ -345,66 +330,67 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔹 Stake Account: [REDACTED]
    Staked amount: 214.9192 SOL
-   USD value: $12950.99
+   USD value: $12832.31
    Delegated to: [REDACTED]
 
+
 🔹 Stake Account: [REDACTED]
+
    Staked amount: 2.7039 SOL
 
-   USD value: $162.94
+   USD value: $161.45
    Delegated to: [REDACTED]
 
 
 ✅ Detailed staking data saved to data/staking.json
 
-💰 Total staked value: $13113.93 USD
-{"totalStakedValue":13113.93211533138}
+💰 Total staked value: $12993.76 USD
+{"totalStakedValue":12993.759083604325}
 
 🔹 Staking process completed!
 
-✅ Total value staking.js: $13113.93 USD
+✅ Total value staking.js: $12993.76 USD
 ▶️ Running nft.js...
 🔄 Fetching NFTs from wallet via Helius...
 
 📜 Fetching page 1...
 
 🚫 Ignored scam: Snozzberries ([REDACTED])
-🚫 Ignored scam: Bоnkеr #2183 ([REDACTED])
 
+🚫 Ignored scam: Bоnkеr #2183 ([REDACTED])
 🚫 Ignored scam: Claim You BOME ([REDACTED])
 🚫 Ignored scam: Player1Taco at ETHdenver2024 ([REDACTED])
+
 🚫 Ignored scam: A Воnker #962 ([REDACTED])
 🚫 Ignored scam: AB Open #01 ([REDACTED])
+
 🚫 Ignored scam: 1800$ Lucky Ticket TAKESAGA.com ([REDACTED])
 🚫 Ignored scam: FOMO 0% HOUSE EDGE GAMES ([REDACTED])
 ✅ Valid NFT found: JupReward #612 ([REDACTED])
-
 🚫 Ignored scam: JUP Third round Drop ([REDACTED])
 🚫 Ignored scam: Claynosaurz Loot Box ([REDACTED])
 🚫 Ignored scam: Truck Coin Swap ([REDACTED])
 
 🚫 Ignored scam: Slеrf #303 ([REDACTED])
 🚫 Ignored scam: Slеrf #1187 ([REDACTED])
+
 🚫 Ignored scam: RAYD.PROMO Pass ([REDACTED])
-
 🚫 Ignored scam: JP Open #009 ([REDACTED])
-
 🚫 Ignored scam: AB Early #001 ([REDACTED])
 🚫 Ignored scam: A WОLF #1133 ([REDACTED])
-🚫 Ignored scam: Sharky Loot Box ([REDACTED])
 
+🚫 Ignored scam: Sharky Loot Box ([REDACTED])
 🚫 Ignored scam: BOX#{numbers} ([REDACTED])
 ✅ Valid NFT found: y00t #814 ([REDACTED])
-
 🚫 Ignored scam: SAGA.PROMO AIRDROP by Saga ([REDACTED])
+
 🚫 Ignored scam: For You 6000Jup ([REDACTED])
 🚫 Ignored scam: Daddy ([REDACTED])
-
 🚫 Ignored scam: SAGA.PROMO PASS ([REDACTED])
 🚫 Ignored scam: TENSOR.MARKETS PASS ([REDACTED])
+
 🚫 Ignored scam: Daddy ([REDACTED])
 🚫 Ignored scam: p.HarrisDesigns - The Journey ([REDACTED])
-
 🚫 Ignored scam: Primes Airdrop Box ([REDACTED])
 ✅ Valid NFT found: $GIFT #1312 ([REDACTED])
 🚫 Ignored scam: AB Early #01 ([REDACTED])
@@ -414,29 +400,28 @@ SOL - Solana (SOL) - 2191.59 USD
 ✅ Valid NFT found: $GIFT #1051 ([REDACTED])
 
 🚫 Ignored scam: Daddy ([REDACTED])
+
 🚫 Ignored scam: Bоnkеr #1391 ([REDACTED])
 🚫 Ignored scam: A WОLF #1671 ([REDACTED])
-
 🚫 Ignored scam: Famous Fox Federation Loot Box ([REDACTED])
 🚫 Ignored scam: Daddy ([REDACTED])
 🚫 Ignored scam: Outstanding crate #271 ([REDACTED])
-🚫 Ignored scam: 🎁2024 Jupiter AirDrop ([REDACTED])
 
+🚫 Ignored scam: 🎁2024 Jupiter AirDrop ([REDACTED])
 🚫 Ignored scam: Limited Drop ([REDACTED])
 🚫 Ignored scam: BOX#{numbers} ([REDACTED])
 ✅ Valid NFT found: Okay Bear #3817 ([REDACTED])
 🚫 Ignored scam: Bоnkеr #45 ([REDACTED])
-
 🚫 Ignored scam: SAGABOX.io Community Drop ([REDACTED])
+
 🚫 Ignored scam: Famous Fox Federation Loot Box ([REDACTED])
 🚫 Ignored scam: Key ([REDACTED])
 🚫 Ignored scam: Okay Bears Loot Box ([REDACTED])
-
 ✅ Valid NFT found: Permit #152 ([REDACTED])
 🚫 Ignored scam: claim $ai16z ([REDACTED])
 🚫 Ignored scam: Slеrf #698 ([REDACTED])
-🚫 Ignored scam: Okay Bears Loot Box ([REDACTED])
 
+🚫 Ignored scam: Okay Bears Loot Box ([REDACTED])
 🚫 Ignored scam: A WОLF #2891 ([REDACTED])
 ✅ Valid NFT found: Qualified #611 ([REDACTED])
 🚫 Ignored scam: Clоuds #1978 ([REDACTED])
@@ -448,11 +433,10 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Limited Drop ([REDACTED])
 🚫 Ignored scam: Outstanding crate #627 ([REDACTED])
 🚫 Ignored scam: Clоuds #2788 ([REDACTED])
-
 🚫 Ignored scam: CircleOnSol.com ([REDACTED])
 🚫 Ignored scam: Claim your WIF ([REDACTED])
-🚫 Ignored scam: 4000Jup For You 4000Jup.com ([REDACTED])
 
+🚫 Ignored scam: 4000Jup For You 4000Jup.com ([REDACTED])
 ✅ Valid NFT found: $GIFT #1312 ([REDACTED])
 🚫 Ignored scam: SAGA.PROMO PASS ([REDACTED])
 🚫 Ignored scam: Slеrf #822 ([REDACTED])
@@ -462,20 +446,18 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Still Faster than ETH ([REDACTED])
 🚫 Ignored scam: AWOLF ([REDACTED])
 🚫 Ignored scam: A WOLFS #1883 ([REDACTED])
-
 🚫 Ignored scam: BOX#{numbers} ([REDACTED])
 🚫 Ignored scam: Sаnctum #74 ([REDACTED])
-🚫 Ignored scam: AB Open #01 ([REDACTED])
 
+🚫 Ignored scam: AB Open #01 ([REDACTED])
 🚫 Ignored scam: Daddy ([REDACTED])
 🚫 Ignored scam: Clоuds #1722 ([REDACTED])
 🚫 Ignored scam: Slеrf #926 ([REDACTED])
-
 🚫 Ignored scam: Clоuds #1195 ([REDACTED])
+
 🚫 Ignored scam: Clоud #2027 ([REDACTED])
 🚫 Ignored scam: Claim You BOME ([REDACTED])
 🚫 Ignored scam: GGSG Loot Box ([REDACTED])
-
 ✅ Valid NFT found: Valannium Ring #73 ([REDACTED])
 🚫 Ignored scam: MAGICEDEN.LOL REWARD ([REDACTED])
 🚫 Ignored scam: Daddy ([REDACTED])
@@ -485,8 +467,8 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Drift ([REDACTED])
 ✅ Valid NFT found: Okay Bear #1414 ([REDACTED])
 🚫 Ignored scam: Shiny Crate ([REDACTED])
-✅ Valid NFT found: SACHI NFT Jackpot #402166 ([REDACTED])
 
+✅ Valid NFT found: SACHI NFT Jackpot #402166 ([REDACTED])
 🚫 Ignored scam: !solusdt.fun 🎁$88,760 USDT ([REDACTED])
 ✅ Valid NFT found: Claynosaurz #363 ([REDACTED])
 🚫 Ignored scam: WASTEBIN #69 ([REDACTED])
@@ -495,7 +477,6 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: AB Open #002 ([REDACTED])
 🚫 Ignored scam: Third round Drop ([REDACTED])
 🚫 Ignored scam: Rare Pass ([REDACTED])
-
 📦 Page 1: 100 NFTs found.
 
 📜 Fetching page 2...
@@ -503,6 +484,7 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: SAGA.PROMO PASS ([REDACTED])
 🚫 Ignored scam: JUPPI.io Super Drop ([REDACTED])
 🚫 Ignored scam: Claim You BOME ([REDACTED])
+
 🚫 Ignored scam: Rare Pass ([REDACTED])
 🚫 Ignored scam: BOX#{numbers} ([REDACTED])
 🚫 Ignored scam: Kahiho Copper 83 ([REDACTED])
@@ -511,7 +493,6 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Snozzberries ([REDACTED])
 🚫 Ignored scam: FOMO 0% HOUSE EDGE GAMES ([REDACTED])
 🚫 Ignored scam: Slеrf #2917 ([REDACTED])
-
 ✅ Valid NFT found: Portals #728 ([REDACTED])
 🚫 Ignored scam: Bоnkеr #642 ([REDACTED])
 🚫 Ignored scam: SAGA.PROMO PASS ([REDACTED])
@@ -522,6 +503,7 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Sаnctum #516 ([REDACTED])
 ✅ Valid NFT found: AB Early #002 ([REDACTED])
 🚫 Ignored scam: Okay Bears Loot Box ([REDACTED])
+
 🚫 Ignored scam: Sаnctum #1888 ([REDACTED])
 🚫 Ignored scam: BOX#{numbers} ([REDACTED])
 🚫 Ignored scam: Bоnkеr #2435 ([REDACTED])
@@ -529,6 +511,7 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Sharky Loot Box ([REDACTED])
 🚫 Ignored scam: By sol-drift.com ([REDACTED])
 🚫 Ignored scam: JUP.RED PASS ([REDACTED])
+
 🚫 Ignored scam: Bоnkеr #320 ([REDACTED])
 ✅ Valid NFT found: $GIFT #1312 ([REDACTED])
 🚫 Ignored scam: Mad Lads Week ([REDACTED])
@@ -537,6 +520,7 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: RAYD.PROMO Luxury Pass ([REDACTED])
 🚫 Ignored scam: Bоnkеr #1287 ([REDACTED])
 🚫 Ignored scam: BACKPACK.PICS PASS ([REDACTED])
+
 🚫 Ignored scam: A WОLF #1808 ([REDACTED])
 🚫 Ignored scam: Clоud #2305 ([REDACTED])
 🚫 Ignored scam: Sharky Loot Box ([REDACTED])
@@ -546,12 +530,14 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: JUPS.io Token Box ([REDACTED])
 🚫 Ignored scam: A WOLF #211 ([REDACTED])
 🚫 Ignored scam: AB Early #001 ([REDACTED])
+
 ✅ Valid NFT found: 0aUABURd1SCI ([REDACTED])
 🚫 Ignored scam: AB Rare #1 ([REDACTED])
 ✅ Valid NFT found:  GIVEAWAY #1523 ([REDACTED])
 🚫 Ignored scam: 100 SOL JUPDAO.COM ([REDACTED])
 🚫 Ignored scam: SAGA.PROMO PASS ([REDACTED])
 🚫 Ignored scam: FOLLOW @SlerfPFPs ([REDACTED])
+
 🚫 Ignored scam: Claim You BOME ([REDACTED])
 🚫 Ignored scam: Clоud #813 ([REDACTED])
 🚫 Ignored scam: Limited Drop ([REDACTED])
@@ -562,20 +548,23 @@ SOL - Solana (SOL) - 2191.59 USD
 🚫 Ignored scam: Primes Airdrop Box ([REDACTED])
 🚫 Ignored scam: MFI.EXPERT PASS ([REDACTED])
 🚫 Ignored scam: 3000$ WIF Drop 3000WIF.com ([REDACTED])
+
 🚫 Ignored scam: Claim You BOME ([REDACTED])
 🚫 Ignored scam: Bоnkеr #1993 ([REDACTED])
 🚫 Ignored scam: Clоud #352 ([REDACTED])
 🚫 Ignored scam: 2400JUP Lucky Box JUPCASE.io ([REDACTED])
+
 🚫 Ignored scam: 🎁2024 Jupiter AirDrop ([REDACTED])
 🚫 Ignored scam: v.watch ([REDACTED])
 🚫 Ignored scam: Clоuds #1674 ([REDACTED])
 🚫 Ignored scam: Claim your 5000WIF ([REDACTED])
-🚫 Ignored scam: Mitya ([REDACTED])
 
+🚫 Ignored scam: Mitya ([REDACTED])
 ✅ Valid NFT found: Mad Lads Inth Pool #7228 ([REDACTED])
 🚫 Ignored scam: A WOLFS #1879 ([REDACTED])
 🚫 Ignored scam: MonkeDAO Loot Box ([REDACTED])
 🚫 Ignored scam: SAGA.PROMO PASS ([REDACTED])
+
 🚫 Ignored scam: Slеrf #1221 ([REDACTED])
 🚫 Ignored scam: Claim You BOME ([REDACTED])
 
@@ -608,7 +597,7 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔍 Processing NFT: y00t #814 ([REDACTED])
 
-📝 NFT: y00t #814 | Collection: y00ts | Floor: 0.9004 SOL
+📝 NFT: y00t #814 | Collection: y00ts | Floor: 1.0000 SOL
 
 🔍 Processing NFT: $GIFT #1312 ([REDACTED])
 
@@ -624,7 +613,7 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔍 Processing NFT: Okay Bear #3817 ([REDACTED])
 
-📝 NFT: Okay Bear #3817 | Collection: okay_bears | Floor: 5.3240 SOL
+📝 NFT: Okay Bear #3817 | Collection: okay_bears | Floor: 6.4000 SOL
 
 🔍 Processing NFT: Permit #152 ([REDACTED])
 
@@ -644,7 +633,7 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔍 Processing NFT: Okay Bear #1414 ([REDACTED])
 
-📝 NFT: Okay Bear #1414 | Collection: okay_bears | Floor: 5.3240 SOL
+📝 NFT: Okay Bear #1414 | Collection: okay_bears | Floor: 6.4000 SOL
 
 🔍 Processing NFT: SACHI NFT Jackpot #402166 ([REDACTED])
 
@@ -652,7 +641,7 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔍 Processing NFT: Claynosaurz #363 ([REDACTED])
 
-📝 NFT: Claynosaurz #363 | Collection: claynosaurz | Floor: 6.0801 SOL
+📝 NFT: Claynosaurz #363 | Collection: claynosaurz | Floor: 6.0691 SOL
 
 🔍 Processing NFT: Unknown ([REDACTED])
 
@@ -660,7 +649,7 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔍 Processing NFT: Portals #728 ([REDACTED])
 
-📝 NFT: Portals #728 | Collection: portals | Floor: 0.0999 SOL
+📝 NFT: Portals #728 | Collection: portals | Floor: 0.1049 SOL
 
 🔍 Processing NFT: AB Early #002 ([REDACTED])
 
@@ -684,7 +673,7 @@ SOL - Solana (SOL) - 2191.59 USD
 
 🔍 Processing NFT: Okay Bear #9135 ([REDACTED])
 
-📝 NFT: Okay Bear #9135 | Collection: okay_bears | Floor: 5.3240 SOL
+📝 NFT: Okay Bear #9135 | Collection: okay_bears | Floor: 6.4000 SOL
 
 🔍 Processing NFT: AB Early #02 ([REDACTED])
 
@@ -693,63 +682,63 @@ SOL - Solana (SOL) - 2191.59 USD
 ✅ Detailed NFT data saved to data/nfts.json
 
 💎 **Summary** 💎
-📊 Total value in SOL: 25.0643 SOL
-💰 Total value in USD: $1510.88
 
+📊 Total value in SOL: 28.3860 SOL
+💰 Total value in USD: $1694.64
 
-🔹 Value recorded in totalNFTValue: $1510.88
+🔹 Value recorded in totalNFTValue: $1694.64
 --- JSON OUTPUT START ---
-{"totalNFTValue":1510.8773774797996}
+{"totalNFTValue":1694.641597677}
 --- JSON OUTPUT END ---
 
-✅ Total value nft.js: $1510.88 USD
+✅ Total value nft.js: $1694.64 USD
 
 📝 **Treasury Summary**:
-💰 Tokens (ex-stable): $187236.35
-💵 Stablecoins: $20663.20
-🔹 Staking: $13113.93211533138
-🎨 NFT: $1510.8773774797996
-🏦 Total treasury value: $222524.36 USD
+💰 Tokens (ex-stable): $185283.17
+💵 Stablecoins: $20710.03
+🔹 Staking: $12993.759083604325
+🎨 NFT: $1694.641597677
+🏦 Total treasury value: $220681.60 USD
 
 --- JSON OUTPUT START ---
-{"totalTreasury":"222524.36","tokenValue":207899.54827039162,"nonStableTokenValue":"187236.35","stakingValue":13113.93211533138,"nftValue":1510.8773774797996,"totalstablevalue":"20663.20"}
+{"totalTreasury":"220681.60","tokenValue":205993.19838718852,"nonStableTokenValue":"185283.17","stakingValue":12993.759083604325,"nftValue":1694.641597677,"totalstablevalue":"20710.03"}
 --- JSON OUTPUT END ---
 ✅ `totalvalue_output.json` saved successfully!
 
 
 ----- calculate.js -----
 ✅ Data read from totalvalue_output.json: {
-  totalTreasury: '222524.36',
-  tokenValue: 207899.54827039162,
-  nonStableTokenValue: '187236.35',
-  stakingValue: 13113.93211533138,
-  nftValue: 1510.8773774797996,
-  totalstablevalue: '20663.20'
+  totalTreasury: '220681.60',
+  tokenValue: 205993.19838718852,
+  nonStableTokenValue: '185283.17',
+  stakingValue: 12993.759083604325,
+  nftValue: 1694.641597677,
+  totalstablevalue: '20710.03'
 }
 ✅ data/summary.json updated successfully!
 ✅ data.json updated successfully!
 📂 Updated content: {
-  "lastUpdated": "19/12/26",
-  "treasuryValue": 222524,
-  "treasuryGen1": 200271.92,
-  "treasuryGen2": 22252.44,
+  "lastUpdated": "20/12/26",
+  "treasuryValue": 220682,
+  "treasuryGen1": 198613.44,
+  "treasuryGen2": 22068.16,
   "solPrice": 60,
-  "nftGen1Value": 401,
-  "nftGen1ValueSol": "6.64",
+  "nftGen1Value": 397,
+  "nftGen1ValueSol": "6.65",
   "nftGen2Value": 25,
   "nftGen2ValueSol": "0.42",
-  "gen1ListingPrice": 172,
+  "gen1ListingPrice": 171,
   "gen1ListingPriceSol": "2.86",
   "gen2ListingPrice": 13,
   "gen2ListingPriceSol": "0.21",
-  "gen1Discount": "-56.98",
+  "gen1Discount": "-57.05",
   "gen1DiscountLabel": "Discounted",
-  "gen2Discount": "-49.03",
+  "gen2Discount": "-49.10",
   "gen2DiscountLabel": "Discounted",
-  "stableValue": 20663,
+  "stableValue": 20710,
   "stablePercentage": 9
 }
 
 
-Finished at: 2026-12-19T09:43:30Z
+Finished at: 2026-12-20T09:49:00Z
 Status: true

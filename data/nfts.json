@@ -1,64 +1,64 @@
 {
-  "lastUpdated": "19/12/26",
-  "updatedAt": "2026-12-19T09:43:09.405Z",
+  "lastUpdated": "20/12/26",
+  "updatedAt": "2026-12-20T09:48:50.385Z",
   "wallet": "EKjb5grMX19c3cAZa5LQjqksDpqqVLTGZrswh79WkPdD",
-  "solPrice": 60.28,
-  "totalValueSol": 25.064322784999995,
-  "totalValue": 1510.8773774797996,
+  "solPrice": 59.7,
+  "totalValueSol": 28.38595641,
+  "totalValue": 1694.641597677,
   "nfts": [
-    {
-      "name": "Claynosaurz #363",
-      "collection": "claynosaurz",
-      "floorSol": 6.0801,
-      "value": 366.508428,
-      "mint": "9hanoN6tzWZ5ypwTUcUxEtj6jEkSyEWgQb94ZmoFqBQK",
-      "hasPrice": true
-    },
     {
       "name": "Okay Bear #3817",
       "collection": "okay_bears",
-      "floorSol": 5.324,
-      "value": 320.93072,
+      "floorSol": 6.399999999,
+      "value": 382.0799999403,
       "mint": "Dz7h57SRzPM5UfoYBSoxbdd44iwNTrgDFeb42Ahqa1yU",
       "hasPrice": true
     },
     {
       "name": "Okay Bear #1414",
       "collection": "okay_bears",
-      "floorSol": 5.324,
-      "value": 320.93072,
+      "floorSol": 6.399999999,
+      "value": 382.0799999403,
       "mint": "A8WSJbmXDuGeJewnJXrVJAoWtFRctiE5GyXVvarVNNWB",
       "hasPrice": true
     },
     {
       "name": "Okay Bear #9135",
       "collection": "okay_bears",
-      "floorSol": 5.324,
-      "value": 320.93072,
+      "floorSol": 6.399999999,
+      "value": 382.0799999403,
       "mint": "2G69irHUmfcmc3rmQ1VdpTrdRXi3GbePuWWPxr6Lrqhw",
+      "hasPrice": true
+    },
+    {
+      "name": "Claynosaurz #363",
+      "collection": "claynosaurz",
+      "floorSol": 6.0691,
+      "value": 362.32527,
+      "mint": "9hanoN6tzWZ5ypwTUcUxEtj6jEkSyEWgQb94ZmoFqBQK",
       "hasPrice": true
     },
     {
       "name": "Valannium Ring #73",
       "collection": "valannium_ring",
       "floorSol": 1.924,
-      "value": 115.97872,
+      "value": 114.86280000000001,
       "mint": "AhAJeBoeLSTxJg4AwGKAt3RboQ4PpBsiQqvjtVY2hdig",
       "hasPrice": true
     },
     {
       "name": "y00t #814",
       "collection": "y00ts",
-      "floorSol": 0.900359533,
-      "value": 54.273672649240005,
+      "floorSol": 0.999999999,
+      "value": 59.6999999403,
       "mint": "GSwiKVPZDqc3GUjUxhBpB7s66zKiD8WwR1SAgAxCWEAA",
       "hasPrice": true
     },
     {
       "name": "Portals #728",
       "collection": "portals",
-      "floorSol": 0.099863252,
-      "value": 6.01975683056,
+      "floorSol": 0.104856414,
+      "value": 6.2599279158,
       "mint": "8FwNXN2hccb2U957iuyupmAhzarWYSvcdHxPSRKuyHqy",
       "hasPrice": true
     },
@@ -66,7 +66,7 @@
       "name": "Mad Lads Inth Pool #7228",
       "collection": "mad_lads_inthpool",
       "floorSol": 0.088,
-      "value": 5.30464,
+      "value": 5.2536,
       "mint": "3tuw2aqL4kL8CAhe8BGT7WtwaDmd28tawpkPZSGBfgvy",
       "hasPrice": true
     },
